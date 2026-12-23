@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : scalable-single-cell-platform
+# File        : create_sample_data.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create the sample data script I mentioned earlier
 import pandas as pd
 import numpy as np
