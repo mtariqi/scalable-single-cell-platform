@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : scalable-single-cell-platform
+# File        : download_data_simple.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create a simplified download script that runs inside Docker
 import os
 import numpy as np

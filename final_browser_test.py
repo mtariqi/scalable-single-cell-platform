@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : scalable-single-cell-platform
+# File        : final_browser_test.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create a final browser test script
 import requests
 import webbrowser

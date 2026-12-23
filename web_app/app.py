@@ -1,4 +1,12 @@
 #!/usr/bin/env python
+# ==============================================================================
+# Project     : scalable-single-cell-platform
+# File        : web_app/app.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Update the web app to handle real data
 import streamlit as st
 import pandas as pd

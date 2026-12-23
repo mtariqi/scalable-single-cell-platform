@@ -1,4 +1,11 @@
 #!/bin/bash
+# ==============================================================================
+# Project     : scalable-single-cell-platform
+# File        : launch_platform.sh
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
 
 echo "🔬 Launching Single-Cell Platform"
 echo "================================="

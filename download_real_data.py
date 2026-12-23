@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : scalable-single-cell-platform
+# File        : download_real_data.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create a Python script to download real single-cell data
 import scanpy as sc
 import os

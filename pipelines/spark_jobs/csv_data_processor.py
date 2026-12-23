@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : scalable-single-cell-platform
+# File        : pipelines/spark_jobs/csv_data_processor.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create a CSV data processor for Spark
 from pyspark.sql import SparkSession
 from pyspark.sql.functions import *
